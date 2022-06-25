@@ -52,3 +52,27 @@ ID| Inner Diameter
 |14.04.2022|on Order|https://github.com/scottbez1/smartknob/issues/16#issuecomment-1094516971; https://github.com/scottbez1/smartknob/issues/16#issuecomment-1099168933|pricey, but near zero cogging|JD Power DC-3515C|
 |14.04.2022|Not Suitable|https://github.com/scottbez1/smartknob/issues/16#issuecomment-1098945225|cogging|GM4008H|
 ||
+
+
+# Other options
+## PCB Motor
+*Such as designed by [Carl Bugeja](https://www.youtube.com/c/CarlBugeja)*
+### Viability
+- Can this type of motor provide enough torque within the power requirements? There is some debate, but [it's worth experimenting](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1132892857)
+
+## 3D Printed motor: brushless
+### Examples
+- https://www.youtube.com/watch?v=Ha0ikqnP4vs
+- https://www.youtube.com/watch?v=YsSm65DAcCg
+### Viability
+- Can this type of motor provide enough torque within the power requirements? _This is an open question_
+- "motors require laminations and not just solid blocks of metal" ([Link to comment](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1132892857)) (Refers to the viability of using 3D-printed metal parts). _This is an open question_
+### Design constraints
+- The material used has to be able to handle some heat without deforming: "Windings get warm even when just in lower percentage duty cycle." ([C44Supra](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1089531471))
+### Drawbacks
+- No current designs that fit the smartknob. May have to be designed from scratch with multiple iterations requiring testing
+- Limiting the printing to non-ferrous materials might limit the available torque
+- Users would have to wind the coils themselves which is time-consuming and tedious
+- Sourcing magnets might be difficult as there may be tight requirements for material, shape, and weight
+## 3D Printed motor: other
+*Add any potentially viable options here*
