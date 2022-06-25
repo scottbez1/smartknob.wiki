@@ -15,6 +15,7 @@ As mentioned in Post https://github.com/scottbez1/smartknob/issues/16#issuecomme
 Abbreviation | Description
 ---|---
 ID| Inner Diameter
+BLDC | Brushless Direct Current (Motor)
 
 
 # Overview (as of 25.06.2022)
