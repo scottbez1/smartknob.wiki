@@ -25,6 +25,14 @@ Abbreviation | Description
 ID| Inner Diameter
 BLDC | Brushless Direct Current (Motor)
 
+# Current status
+(updated 2022-06-26)
+
+There are 2 promising options:
+- Wanzhida OT-EM3215BLDC - this appears to be the original motor manufacturer, and I have received samples and sent an original motor to them to confirm production parameters. This is the most promising option.
+- JD-Power MY-3515C - this is a really well-built motor (higher build quality than the Wanzhida motor). This has the 2nd least cogging torque of all motor options I've tested (2nd only to the original/OT-EM3215BLDC), so it's still a possible option. Mechanically, the knob would need to be made ~5-10mm taller to fit this motor, and the PCB would need a redesign of mounting holes for it.
+
+I am also currently in talks with a US electronics manufacturer/retailer about possibly distributing motors once selected. More info to come!
 
 # Overview
 >lastest post checked 25.06.2022 https://github.com/scottbez1/smartknob/issues/16#issuecomment-1166280057
