@@ -35,7 +35,7 @@ There are 2 promising options:
 I am also currently in talks with a US electronics manufacturer/retailer about possibly distributing motors once selected. More info to come!
 
 # Overview
->lastest post checked 25.06.2022 https://github.com/scottbez1/smartknob/issues/16#issuecomment-1166280057
+>lastest post checked 02.07.2022 https://github.com/scottbez1/smartknob/issues/16#issuecomment-1172766339
 
 |Last updated | Photo |	Status | Motor Name | Mentions | Note | Motor |
 |---|---|---|---|---|---|---|
@@ -88,7 +88,9 @@ I am also currently in talks with a US electronics manufacturer/retailer about p
 |13.06.2022||Ordered|Mitsumi 12V BLDC|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1153447912)||[Link](https://pl.aliexpress.com/item/4000386782519.html)|
 |23.06.2022||Not investigated|32mm BLDC 3205|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1164360697)|||
 |23.06.2022|![image](https://shop.iflight-rc.com/image/cache/catalog/product/%20iPower-Motor-GM3506-Gimbal-Motor/%20GM3506-Gimbal-Motor%20(5)-1000x1000.jpg)|Not investigated|iPower GM3506 with AS5048A Encoder|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1164912017)|can be found without the encoder for cheaper|[Link](https://www.robotshop.com/en/ipower-motor-gm3506-brushless-gimbal-motor-w-as5048a-encoder.html); [Link](https://www.aliexpress.com/item/2255800539949115.html?gatewayAdapt=4itemAdapt)|
-||
+|02.07.2022||Not investigated|Micro PTZ Motor DC12V 3205|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1172766339)||[Link](https://www.aliexpress.com/item/3256804199125287.html)|
+|||||||
+
 # Other options
 ## PCB Motor
 *Such as designed by [Carl Bugeja](https://www.youtube.com/c/CarlBugeja)*
