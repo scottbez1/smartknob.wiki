@@ -35,7 +35,7 @@ There are 2 promising options:
 I am also currently in talks with a US electronics manufacturer/retailer about possibly distributing motors once selected. More info to come!
 
 # Overview
->lastest post checked 02.07.2022 https://github.com/scottbez1/smartknob/issues/16#issuecomment-1172766339
+>lastest post checked 13.07.2022 https://github.com/scottbez1/smartknob/issues/16#issuecomment-1182761256
 
 |Last updated | Photo |	Status | Motor Name | Mentions | Note | Motor |
 |---|---|---|---|---|---|---|
@@ -68,7 +68,7 @@ I am also currently in talks with a US electronics manufacturer/retailer about p
 |06.04.2022||Requested seller|12V Hollow Shaft Brushless Gimbal 3215 with Slip Ring|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1089858628)||[Link](https://www.newegg.com/p/298-00HJ-001V2?Item=9SIAUXBH9W9177)|
 |07.04.2022||Not Suitable|HONGYI Micro PTZ Gimbal Motor 2204|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1091077602); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1091200895)|not enough power|[Link](https://www.amazon.com/HONGYI-Gimbal-brushless-Bearing-Accessories/dp/B085L5BW9H/ref=pd_sbs_sccl_3/141-6533568-7761633?pd_rd_w=rW5J4&pf_rd_p=dfec2022-428d-4b18-a6d4-8f791333a139&pf_rd_r=KYJN9G1VVEMHN3Y9D9G4&pd_rd_r=2982e7f7-d4e0-4049-842a-92c8fea04631&pd_rd_wg=RNI8V&pd_rd_i=B085L5BW9H&psc=1)|
 |07.04.2022||Not investigated|Frameless Motors|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1091338349); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1091991271)|need a bearing assembly, pobably too expensive|[Link](https://www.alliedmotion.com/brushless-motors/brushless-direct-drive-torque-motors/megaflux-frameless-direct-drive-torque-motors/)|
-|25.06.2022||still investigating|Wanzhida OT-EM3215BLDC|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1094482805); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1094516971); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1135422963); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1166189096https://github.com/scottbez1/smartknob/issues/16#issuecomment-1148311100https://github.com/scottbez1/smartknob/issues/16#issuecomment-1139714577)|issue with static friction|[Link](http://www.wanzhida.cn/Products/otem3215bldc.html)|
+|13.07.2022||still investigating|Wanzhida OT-EM3215BLDC|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1094482805); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1094516971); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1135422963); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1166189096); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1148311100) ;[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1139714577); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1182721701)|issue with static friction|[Link](http://www.wanzhida.cn/Products/otem3215bldc.html)|
 |04.05.2022||tested|JD Power DC-3515C|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1094516971); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1099168933); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1100721040); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1117413751)|pricey, higher torque but also more cogging||
 |14.04.2022||Not Suitable|GM4008H|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1098945225)|cogging||
 |14.04.2022||Not Suitable|20V-24V 2804 PTZ BLDC Motor NdFeB|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1099193642); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1099310471); |prob. Cogging, no diametric magnet|[Link](https://de.aliexpress.com/item/1005002533090215.html)|
@@ -89,6 +89,7 @@ I am also currently in talks with a US electronics manufacturer/retailer about p
 |23.06.2022||Not investigated|32mm BLDC 3205|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1164360697)|||
 |23.06.2022|![image](https://shop.iflight-rc.com/image/cache/catalog/product/%20iPower-Motor-GM3506-Gimbal-Motor/%20GM3506-Gimbal-Motor%20(5)-1000x1000.jpg)|Not investigated|iPower GM3506 with AS5048A Encoder|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1164912017)|can be found without the encoder for cheaper|[Link](https://www.robotshop.com/en/ipower-motor-gm3506-brushless-gimbal-motor-w-as5048a-encoder.html); [Link](https://www.aliexpress.com/item/2255800539949115.html?gatewayAdapt=4itemAdapt)|
 |02.07.2022||Not investigated|Micro PTZ Motor DC12V 3205|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1172766339)||[Link](https://www.aliexpress.com/item/3256804199125287.html)|
+|06.07.2022||Not investigated| Gimbal Motor 2204 260KV|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1175940397)||[Link](https://de.aliexpress.com/item/32960476136.html)|
 |||||||
 
 # Other options
