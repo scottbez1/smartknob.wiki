@@ -35,7 +35,7 @@ There are 2 promising options:
 I am also currently in talks with a US electronics manufacturer/retailer about possibly distributing motors once selected. More info to come!
 
 # Overview
->lastest post checked 13.07.2022 https://github.com/scottbez1/smartknob/issues/16#issuecomment-1182761256
+>lastest post checked 20.07.2022 https://github.com/scottbez1/smartknob/issues/16#issuecomment-1189671077
 
 |Last updated | Photo |	Status | Motor Name | Mentions | Note | Motor |
 |---|---|---|---|---|---|---|
@@ -44,7 +44,7 @@ I am also currently in talks with a US electronics manufacturer/retailer about p
 |06.04.2022||Not investigated|Cubemars|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1079658082); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1089705281)|little cogging|[Link](https://store.cubemars.com/)|
 |27.03.2022|![image](https://user-images.githubusercontent.com/414890/175828043-fa3fdce2-2f65-4d44-afef-cbbf39c0a4fa.png)|Out of Stock/Not Suitable|Micro 3413 Modell|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1079810381)|Looks similar to original, but different size and hole pattern|[Link](https://www.aliexpress.com/item/1005003751799249.html)|
 |27.03.2022|![image](https://user-images.githubusercontent.com/414890/175828093-970a6739-a2c8-4330-98cb-5ccde295a106.png)|Not Suitable|standard t-motor GB2208|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1079940098)|probably too thick|standard t-motor GB2208|
-|27.03.2022|![image](https://user-images.githubusercontent.com/414890/175828120-99594e09-a4cb-4504-a16f-12d758b6ef08.png)|Not investigated|MiTooT/Flycat/whatEverRandomName 2805 motors|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1079940098)||[Link](https://www.aliexpress.com/item/32953126469.html)|
+|20.07.2022|![image](https://user-images.githubusercontent.com/414890/175828120-99594e09-a4cb-4504-a16f-12d758b6ef08.png)|Not Suitable|MiTooT/Flycat/whatEverRandomName 2805 motors|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1079940098); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1189671077)|noticable Cogging|[Link](https://www.aliexpress.com/item/32953126469.html)|
 |27.03.2022|![image](https://user-images.githubusercontent.com/414890/175828199-6c2fb967-c36a-4f55-a218-4a4dc7687051.png)|Not investigated|2204 260KV / 2804 100KV / 2805 140KV Gimbal motor|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1079940098)||"Lidar" motor" [Link](https://www.aliexpress.com/item/1005004036821327.html)|
 |28.03.2022||Not Suitable|2804 140KV Brushless Gimbal Motor|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1080893204)|too much cogging torque, poor internal construction||
 |14.04.2022|![image](https://user-images.githubusercontent.com/414890/175828220-962ea589-aa1f-45d9-bc4c-b1fd896dda26.png)|Not Suitable|DC 20V-24V NdFeB PTZ Motor|[Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1079811633); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1080893204); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1099193642); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1099310471); [Link](https://github.com/scottbez1/smartknob/issues/16#issuecomment-1099615174)|too much cogging torque|[Link](https://www.aliexpress.com/item/1005001968864724.html)|
